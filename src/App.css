@@ -634,3 +634,40 @@
     font-size: 11px;
   }
 }
+
+.app-shell :is(
+  .site-header-label,
+  .section-eyebrow,
+  .dashboard-hero-date,
+  .hero-art-core small,
+  .hero-art-caption,
+  .progress-card-top,
+  .calendar-weekdays span,
+  .calendar-legend,
+  .year-overview-heading strong,
+  .year-overview-heading span,
+  .year-month,
+  .calendar-month-label,
+  .habit-count,
+  .habit-summary-copy small,
+  .habit-summary-progress strong,
+  .habit-summary-meta,
+  .day-completion-count,
+  .habit-filter-label,
+  .daily-habit,
+  .settings-help,
+  .settings-feedback,
+  .dashboard-actions button,
+  .dashboard-tools summary,
+  .tool-field,
+  .tool-field small,
+  .month-today,
+  .habit-empty-state p,
+  .habit-empty-state button
+) {
+  font-size: 12px;
+}
+
+.app-shell .calendar-day {
+  font-size: 13px;
+}
