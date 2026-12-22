@@ -1,0 +1,218 @@
+.calendar-card {
+  padding: 21px;
+  border: 1px solid rgba(216, 229, 242, 0.9);
+  border-radius: 19px;
+  background: rgba(255, 255, 255, 0.88);
+  box-shadow: 0 14px 36px rgba(38, 84, 132, 0.06);
+  backdrop-filter: blur(14px);
+}
+
+.calendar-card-heading,
+.year-overview-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.section-eyebrow {
+  color: #7a91a8;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.15px;
+}
+
+.calendar-card-heading h2 {
+  margin: 4px 0 0;
+  color: #294560;
+  font-family: Manrope, sans-serif;
+  font-size: 17px;
+  letter-spacing: -0.35px;
+}
+
+.calendar-month-label {
+  color: #607890;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.calendar-weekdays,
+.calendar-days {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.calendar-weekdays {
+  margin: 17px 0 6px;
+}
+
+.calendar-weekdays span {
+  color: #8699ab;
+  font-size: 9px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.calendar-day,
+.calendar-blank {
+  min-width: 0;
+  min-height: 43px;
+  border-radius: 10px;
+}
+
+.calendar-day {
+  position: relative;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 3px;
+  padding: 3px;
+  border: 1px solid transparent;
+  color: #526a82;
+  background: #f0f5fa;
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: 600;
+  transition: transform 150ms ease, border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.calendar-day:hover {
+  box-shadow: 0 4px 10px rgba(35, 83, 133, 0.12);
+  transform: translateY(-2px);
+}
+
+.calendar-day i {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #bac4bb;
+}
+
+.calendar-day.complete {
+  color: #fff;
+  background: linear-gradient(145deg, #4b9868, #30734c);
+  box-shadow: 0 4px 10px rgba(53, 121, 78, 0.16);
+}
+
+.calendar-day.complete i {
+  background: rgba(255, 255, 255, 0.85);
+}
+
+.calendar-day.missed {
+  color: #7a514b;
+  background: #f8eae6;
+}
+
+.calendar-day.partial {
+  color: #69501b;
+  background: linear-gradient(145deg, #fff4d5, #f3e4b7);
+}
+
+.calendar-day.partial i {
+  background: #c5942f;
+}
+
+.calendar-day.missed i {
+  background: #d98b7d;
+}
+
+.calendar-day.today {
+  border-color: #3986d4;
+  box-shadow: inset 0 0 0 1px #3986d4;
+}
+
+.calendar-day.selected {
+  outline: 2px solid #3178b9;
+  outline-offset: 2px;
+}
+
+.calendar-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 14px;
+  color: #7e91a4;
+  font-size: 8px;
+}
+
+.calendar-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.calendar-legend i {
+  width: 8px;
+  height: 8px;
+  border-radius: 3px;
+}
+
+.legend-complete { background: #39744f; }
+.legend-partial { background: #e8ca7e; }
+.legend-missed { background: #f0ddd8; }
+
+.year-overview {
+  margin-top: 19px;
+  padding-top: 15px;
+  border-top: 1px solid #edf0eb;
+}
+
+.year-overview-heading strong {
+  color: #435d77;
+  font-size: 10px;
+}
+
+.year-overview-heading span {
+  color: #8899aa;
+  font-size: 8px;
+}
+
+.year-month-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 7px;
+  margin-top: 10px;
+}
+
+.year-month {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3px;
+  padding: 6px 7px;
+  border: 1px solid #e6edf4;
+  border-radius: 8px;
+  color: #5e7489;
+  background: #fbfdff;
+  cursor: pointer;
+  font-size: 10px;
+  transition: border-color 140ms ease, background 140ms ease, transform 140ms ease;
+}
+
+.year-month:hover {
+  border-color: #a7c7e5;
+  transform: translateY(-1px);
+}
+
+.year-month.active {
+  border-color: #9fc2e3;
+  color: #286eae;
+  background: #edf6ff;
+  font-weight: 700;
+}
+
+.year-month i {
+  width: 8px;
+  height: 8px;
+  border-radius: 3px;
+  background: #e5e9e4;
+}
+
+.year-month i.some { background: #b4d7f3; }
+.year-month i.full { background: #39744f; }
+
+@media (max-width: 600px) {
+  .calendar-card { padding: 16px 13px; }
+  .calendar-weekdays, .calendar-days { gap: 3px; }
+  .calendar-day, .calendar-blank { min-height: 36px; border-radius: 6px; }
+}

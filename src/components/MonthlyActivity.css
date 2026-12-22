@@ -1,0 +1,155 @@
+.monthly-activity {
+  padding: 18px 19px 14px;
+  border: 1px solid #e3e9e1;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.88);
+  box-shadow: 0 8px 23px rgba(34, 57, 40, 0.04);
+}
+
+.activity-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.activity-heading h2 {
+  margin: 0;
+  color: #2b3f32;
+  font-family: Manrope, sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.activity-heading span {
+  color: #859287;
+  font-size: 10px;
+}
+
+.activity-weekdays,
+.activity-calendar {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 7px;
+}
+
+.activity-weekdays {
+  margin-bottom: 7px;
+}
+
+.activity-weekdays span {
+  color: #88948a;
+  font-size: 9px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.activity-day,
+.activity-empty-cell {
+  min-height: 44px;
+  border-radius: 8px;
+}
+
+.activity-day {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 7px 8px;
+  border: 1px solid transparent;
+  color: #56695b;
+  background: #f2f5f0;
+  font-size: 10px;
+}
+
+.activity-day small {
+  color: #557a61;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.activity-day.few {
+  color: #42644b;
+  background: #dcebdd;
+}
+
+.activity-day.some {
+  color: #315a3d;
+  background: #bdd9c0;
+}
+
+.activity-day.full {
+  color: #fff;
+  background: #39744f;
+}
+
+.activity-day.full small {
+  color: #fff;
+}
+
+.activity-day.today {
+  border-color: #427a55;
+  box-shadow: 0 0 0 2px rgba(66, 122, 85, 0.11);
+}
+
+.activity-legend {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 5px;
+  margin-top: 13px;
+  color: #879287;
+  font-size: 9px;
+}
+
+.activity-legend span:first-child {
+  margin-right: 2px;
+}
+
+.activity-legend span:last-child {
+  margin-left: 2px;
+}
+
+.activity-legend i {
+  width: 11px;
+  height: 11px;
+  border-radius: 3px;
+  background: #f2f5f0;
+}
+
+.activity-legend i.few {
+  background: #dcebdd;
+}
+
+.activity-legend i.some {
+  background: #bdd9c0;
+}
+
+.activity-legend i.full {
+  background: #39744f;
+}
+
+@media (max-width: 600px) {
+  .monthly-activity {
+    padding: 15px 11px 12px;
+  }
+
+  .activity-weekdays,
+  .activity-calendar {
+    gap: 4px;
+  }
+
+  .activity-day,
+  .activity-empty-cell {
+    min-height: 39px;
+    border-radius: 6px;
+  }
+
+  .activity-day {
+    padding: 5px;
+    font-size: 9px;
+  }
+
+  .activity-day small {
+    font-size: 8px;
+  }
+}
